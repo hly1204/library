@@ -199,7 +199,7 @@ $$
 
 which gives us the implementation of IFFT.
 
-To reduce $\sharp \times$, we should use Karatsuba's algorithm when $n$ is so small that cannot be handled by recursion, or sometimes change to Nussbaumer trick as suggested by Bernstein. I learned this from Nachiaさん's code <https://judge.yosupo.jp/submission/351055>.
+To reduce $\sharp \times$, we should use Karatsuba's algorithm when $n$ is so small that cannot be handled by recursion, or sometimes change to Nussbaumer trick as suggested by Bernstein. I learned this from Nachiaさん's code <https://judge.yosupo.jp/submission/351055>. This is also mentioned in Nachiaさん's blog [Schönhage-Strassen のアルゴリズム　メモ](https://scrapbox.io/nachia-cp/Sch%C3%B6nhage-Strassen_%E3%81%AE%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E3%80%80%E3%83%A1%E3%83%A2).
 
 ## References
 
